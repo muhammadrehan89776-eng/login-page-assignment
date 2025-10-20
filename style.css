@@ -1,0 +1,83 @@
+body {
+    background-color: rgb(244, 244, 244);
+    padding: 35px;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Facebook Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: rgb(24, 119, 242);
+}
+
+p {
+    font-family: Helvetica, Arial, sans-serif;
+    text-align: center;
+}
+
+.first {
+    width: 300px;
+    height: 317px;
+    border: 2px solid rgb(221, 223, 226);
+    background-color: rgb(255, 255, 255);
+    border-radius: 6px;
+    margin-inline: auto;
+}
+
+.first :nth-child(1) {
+    padding: 10px;
+    margin: 15px;
+    border: 1px solid rgba(221, 223, 226, 1);
+    border-radius: 6px;
+    width: 240px;
+}
+
+.first :nth-child(2) {
+    padding: 10px;
+    margin: 15px;
+    border: 1px solid rgba(221, 223, 226, 1);
+    margin-top: 0px;
+    border-radius: 6px;
+    width: 240px;
+}
+
+.first :nth-child(3) {
+    padding: 10px;
+    width: 260px;
+    background-color: rgb(24, 119, 242);
+    color: rgb(255, 255, 255);
+    border: 1px solid rgba(24, 119, 242, 1);
+    border-radius: 6px;
+    margin-top: 12px;
+    font-family: Helvetica, Arial, sans-serif;
+    font-weight: 600;
+    margin: 15px;
+}
+
+.second {
+    font-size: 12px;
+    color: rgb(55, 109, 234);
+}
+
+.third {
+    width: 280px;
+    height: 1px;
+    background-color: rgba(218, 221, 225, 1);
+    margin: 9px;
+    margin-top: 20px;
+}
+
+.four {
+    padding: 10px;
+    margin-left: 79px;
+    font-weight: 600;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(31, 183, 31);
+    margin-top: 15px;
+}
+
+.five{
+    font-size: 12px;
+    margin-top: 22px;
+}
